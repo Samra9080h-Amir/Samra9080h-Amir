@@ -19,19 +19,51 @@
 
 ## 👩‍💻 `whoami`
 
-```js
-const samra = {
-  name:      "Samra Amir",
-  role:      "Full Stack Web Developer 💜",
-  stack:     ["MongoDB", "Express", "React", "Node.js"],
-  currently: "Building modern web applications 🔭",
-  learning:  "Advanced MERN Stack + AI integrations 🌱",
-  focus:     "Clean code & responsive UI/UX 🎯",
-  funFact:   "I turn complex problems into simple solutions ⚡",
-  openTo:    ["Collaborations", "Exciting projects", "New ideas"],
-  motto:     "Building today, innovating tomorrow."
-};
-```
+<div align="center">
+
+<img src="https://img.shields.io/badge/NAME-Samra%20Amir-8B5CF6?style=for-the-badge&logo=githubsponsors&logoColor=white" />
+<img src="https://img.shields.io/badge/ROLE-Full%20Stack%20Web%20Developer-EC4899?style=for-the-badge&logo=react&logoColor=white" />
+
+<img src="https://img.shields.io/badge/STACK-MongoDB%20%7C%20Express%20%7C%20React%20%7C%20Node.js-6366F1?style=for-the-badge&logo=mongodb&logoColor=white" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h3>🔭</h3>
+<b>Currently</b><br/>
+<sub>Building modern<br/>web applications</sub>
+</td>
+<td align="center" width="25%">
+<h3>🌱</h3>
+<b>Learning</b><br/>
+<sub>Advanced MERN Stack<br/>+ AI integrations</sub>
+</td>
+<td align="center" width="25%">
+<h3>🎯</h3>
+<b>Focus</b><br/>
+<sub>Clean code &<br/>responsive UI/UX</sub>
+</td>
+<td align="center" width="25%">
+<h3>🤝</h3>
+<b>Open To</b><br/>
+<sub>Collaborations &<br/>exciting projects</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/⚡%20Fun%20Fact-I%20turn%20complex%20problems%20into%20simple%20solutions-A78BFA?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=EC4899&center=true&vCenter=true&width=520&lines=%22Building+today%2C+innovating+tomorrow.%22" />
+
+</div>
+
+<br/>
 
 <br/>
 
