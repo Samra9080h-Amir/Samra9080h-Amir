@@ -1,12 +1,8 @@
-<div align="left">
-
 `Samra-Amir / README.md`
 
 ```bash
 $ whoami
 ```
-
-</div>
 
 <h1 align="center">Hi there, I'm <a href="https://github.com/YOUR-USERNAME">Samra</a> 👋</h1>
 
@@ -27,24 +23,24 @@ $ whoami
 <td width="68%" valign="top">
 
 👩‍💻 **About Me** ✨ Full Stack Web Developer | Creative Problem Solver<br/>
-🔭 Currently working on modern web applications<br/>
 🌱 Learning advanced MERN Stack and AI integrations<br/>
+🔭 Currently working on modern web applications<br/>
 🎯 Focused on clean code and responsive UI/UX<br/>
-🤝 Open to collaborations and exciting projects, [Contact me](mailto:YOUR-EMAIL)<br/>
+📫 How to reach me: [Send Email](mailto:YOUR-EMAIL) or [Connect on LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)<br/>
+🤝 Open to collaborations and exciting projects<br/>
 💬 Ask me about React / Node.js / MongoDB / Web Development<br/>
 ⚡ Fun fact: I love turning complex problems into simple solutions!
 
 </td>
 <td width="32%" align="center" valign="middle">
 
-<!-- Apni pasand ki cartoon / pixel-art image ya GIF ka link yahan lagao -->
-<img src="YOUR-CARTOON-IMAGE-URL" width="220" alt="cartoon" />
+<img src="assets/cartoon.svg" width="240" alt="Pixel art cartoon" />
 
 </td>
 </tr>
 </table>
 
-### 🧰 Tech Stack
+### 🛠️ Tech Stack
 
 **Languages/Script:**
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
@@ -76,15 +72,24 @@ $ whoami
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" />
 
-## 🏅 Certification Badges
+## 🏅 Skill Badges
 
-<!--
-Apne certification badges yahan lagao, jaise:
 <p align="center">
-  <img src="BADGE-1-URL" width="100" />
-  <img src="BADGE-2-URL" width="100" />
+  <img src="assets/badge-fullstack.svg" width="100" alt="Full Stack" />
+  <img src="assets/badge-mern.svg" width="100" alt="MERN Stack" />
+  <img src="assets/badge-react.svg" width="100" alt="React" />
+  <img src="assets/badge-node.svg" width="100" alt="Node.js" />
+  <img src="assets/badge-uiux.svg" width="100" alt="UI/UX" />
 </p>
--->
+
+<details>
+<summary><b>📝 Curated Articles</b></summary>
+<br/>
+
+- Coming soon: articles on React, Node.js and MERN Stack
+- Coming soon: tips on clean code and responsive UI/UX
+
+</details>
 
 <details>
 <summary><b>🚀 Featured Projects</b></summary>
@@ -145,13 +150,18 @@ Apne certification badges yahan lagao, jaise:
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile-Views&color=8b5cf6&style=flat-square" />
   <a href="YOUR-X-LINK"><img src="https://img.shields.io/badge/Follow_Me-000000?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="YOUR-TWITCH-LINK"><img src="https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/offline-6b7280?style=flat-square" />
   <a href="https://github.com/YOUR-USERNAME?tab=stars"><img src="https://img.shields.io/badge/Star_Gazers-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="YOUR-DISCORD-LINK"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white" /></a>
   <a href="https://github.com/YOUR-USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR-USERNAME?label=Followers&style=flat-square&logo=github&color=8b5cf6" /></a>
   <a href="YOUR-YOUTUBE-LINK"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/always-learning-8B5CF6?style=flat-square" />
 </p>
 
 <table align="center">
 <tr>
+<td align="center" width="8%">💻</td>
 <td align="center">
 
 Do you want to contact me for collaboration opportunities? → [Contact Details](mailto:YOUR-EMAIL)<br/>
@@ -160,7 +170,7 @@ Show some 💜 by starring some of the repositories!
 </td>
 <td align="center">
 
-<img src="https://img.shields.io/badge/written%20by-human-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/written%20by-human-8B5CF6?style=for-the-badge" alt="written by human" />
 
 </td>
 </tr>
